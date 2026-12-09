@@ -17,7 +17,7 @@
  AppPublisher                     = NetworkDLS
  AppPublisherURL                  = http://www.NetworkDLS.com/
  AppUpdatesURL                    = http://www.NetworkDLS.com/
- AppVersion                       = 1.0.0
+ AppVersion                       = 1.0.1
 
 [Components]
  Name: "Server";       Description: "Server";                     Types: Full Compact Custom;
