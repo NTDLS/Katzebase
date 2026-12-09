@@ -72,8 +72,8 @@
     <PackageReference Include="NTDLS.DelegateThreadPooling" Version="2.1.4" />
     <PackageReference Include="NTDLS.ExpressionParser" Version="1.6.3" />
     <PackageReference Include="NTDLS.FastMemoryCache" Version="1.9.5" />
-    <PackageReference Include="RocksDB" Version="11.12.0.7641" />
-    <PackageReference Include="Serilog" Version="4.4.0" />
+    <PackageReference Include="RocksDB" Version="11.14.0.8969" />
+    <PackageReference Include="Serilog" Version="4.4.2" />
   </ItemGroup>
 
   <ItemGroup>

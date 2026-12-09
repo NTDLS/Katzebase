@@ -33,7 +33,7 @@
 
   <ItemGroup>
     <PackageReference Include="Dapper" Version="2.1.100" />
-    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <PackageReference Include="NTDLS.EmbeddedResource" Version="1.0.6" />
     <PackageReference Include="NTDLS.WinFormsHelpers" Version="1.6.5" />
   </ItemGroup>
